@@ -1,3 +1,34 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=formfactory-ai&project=formfactory&lang=id">Bahasa Indonesia</a>
+      </div>
+    </div>
+  </details>
+</div>
+
 # FormFactory: An Interactive Benchmarking Suite for Multimodal Form-Filling Agents
 
 ![](img/fig1v1_page_1.png)
